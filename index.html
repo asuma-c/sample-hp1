@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>sample-hp1</title>
+  <link rel="stylesheet" href="base.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&family=Shippori+Mincho:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="home.html">kissa desk</a>
+      <nav class="site-nav" aria-label="メインナビゲーション">
+        <a href="home.html">Home</a>
+        <a href="index.html" aria-current="page">Work</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="page-intro" aria-labelledby="page-title">
+        <h1 id="page-title">Work &amp; About</h1>
+        <nav class="subnav" aria-label="ページ内目次">
+          <a href="#work">制作について</a>
+          <a href="#services">サービス &amp; 料金</a>
+          <a href="#profile">運営者について</a>
+          <a href="#process">作業ステップ &amp; 使用ツール</a>
+        </nav>
+      </section>
+
+      <section id="work" class="block" aria-labelledby="work-heading">
+        <div class="section-head">
+          <h2 id="work-heading">制作について</h2>
+        </div>
+
+        <div class="work-list">
+          <article class="work-card has-bg" style="--card-bg: url('images/c1.jpeg');">
+            <h3 class="work-title">地域ロースタリーのブランドサイト</h3>
+            <p class="work-desc">情報が点在していたため、豆の背景と購入導線を整理。3ページ構成で迷わず読める設計に。</p>
+            <div class="work-meta">
+              <span>企画・構成・実装 / 2025</span>
+            </div>
+          </article>
+
+          <article class="work-card has-bg" style="--card-bg: url('images/c2.jpeg');">
+            <h3 class="work-title">建築設計事務所のポートフォリオ刷新</h3>
+            <p class="work-desc">竣工写真の比率とテキスト量を統一し、施工事例を後から追加しやすいテンプレートへ移行。</p>
+            <div class="work-meta">
+              <span>編集・実装 / 2024</span>
+            </div>
+          </article>
+
+          <article class="work-card has-bg" style="--card-bg: url('images/c3.jpeg');">
+            <h3 class="work-title">独立系書店のエッセイ連載立ち上げ</h3>
+            <p class="work-desc">月1回の更新でも負担にならない見出しルールと入稿フローを作成。</p>
+            <div class="work-meta">
+              <span>編集・執筆 / 2024</span>
+            </div>
+          </article>
+
+          <article class="work-card has-bg" style="--card-bg: url('images/c4.jpeg');">
+            <h3 class="work-title">小規模メーカーの製品案内LP</h3>
+            <p class="work-desc">専門用語をかみ砕き、問い合わせ前に仕様と納期感が伝わる構成へ再編。</p>
+            <div class="work-meta">
+              <span>コピー・実装 / 2023</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="nda-note">
+          ※NDA（秘密保持契約）の都合上、非公開の実績があります。類似事例は面談時に口頭でご案内します。
+        </p>
+      </section>
+
+      <section id="services" class="block" aria-labelledby="services-heading">
+        <div class="section-head">
+          <h2 id="services-heading">サービス &amp; 料金</h2>
+          <p class="terms">
+            スコープと工数に応じてお見積もりします。下記はあくまで目安です。
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">領域</th>
+                <th scope="col">主な内容</th>
+                <th scope="col">期間の目安</th>
+                <th scope="col">料金の目安</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Webサイト制作（小規模）</td>
+                <td>構成案、デザイン、実装、基本SEO</td>
+                <td>1〜2ヶ月</td>
+                <td class="fee">25万円〜</td>
+              </tr>
+              <tr>
+                <td>編集・記事制作</td>
+                <td>取材、構成、執筆、校正（1本あたり）</td>
+                <td>2〜3週間</td>
+                <td class="fee">5万円〜</td>
+              </tr>
+              <tr>
+                <td>情報設計・棚卸し</td>
+                <td>既存サイトの診断、ワイヤーフレーム、文面案</td>
+                <td>2〜4週間</td>
+                <td class="fee">12万円〜</td>
+              </tr>
+              <tr>
+                <td>スポット相談・見直し</td>
+                <td>公開後レビュー、コピー添削、年次更新</td>
+                <td>単発・数日</td>
+                <td class="fee">3万円〜</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="terms">
+          請求書払い（月末締め・翌月末払い）対応。インボイス登録の有無や源泉徴収の扱いは相談時に明記します。
+        </p>
+      </section>
+
+      <section id="profile" class="block" aria-labelledby="profile-heading">
+        <div class="section-head">
+          <h2 id="profile-heading">プロフィール</h2>
+        </div>
+
+        <div class="profile-grid">
+          <div class="profile-copy">
+            <p>
+              出版社での編集業務と制作会社でのフロントエンド実装を5年間手掛け、現在は kissa desk として独立。
+            </p>
+            <p>
+              出版社で培った、編集力を武器にWeb制作ではデザインだけに頼らない情報設計を強みにしています。派手なトレンドを追うよりも、読み手が迷わず、作り手も無理なく更新し続けられる仕組みをつくることを大切にしています。
+            </p>
+          </div>
+
+          <ul class="facts">
+            <li><span>拠点</span>東京都内（オンライン中心・打ち合わせは柔軟に対応）</li>
+            <li><span>稼働目安</span>週20〜30時間程度をクライアントワークに配分</li>
+            <li><span>得意な相手</span>少人数チーム、代表者直結の相談、リブランディング初期</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="process" class="block" aria-labelledby="process-heading">
+        <div class="section-head">
+          <h2 id="process-heading">作業ステップ &amp; 使用ツール</h2>
+        </div>
+
+        <ol class="steps">
+          <li><strong>ヒアリング</strong><span>目的・現状・NG事項を整理し、ゴールを合意。</span></li>
+          <li><strong>構成・試作</strong><span>骨子と画面案を共有し、認識のズレを早期に解消。</span></li>
+          <li><strong>仕上げ・引き渡し</strong><span>公開後の運用メモを添えて納品。</span></li>
+        </ol>
+
+        <div class="tools">
+          <strong>使用ツール</strong>
+          <span>Figma / Notion / VS Code / Google Workspace / Slack（チャットツールは先方指定に合わせる）</span>
+        </div>
+      </section>
+
+      <section class="contact-band" aria-labelledby="contact-heading">
+        <div class="contact-copy">
+          <h2 id="contact-heading">Contact</h2>
+          <p>新規のご相談は、時期や規模が固まっていない段階でもお受けしています。</p>
+        </div>
+        <a class="btn" href="contact.html">相談フォームへ</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© kissa desk</div>
+  </footer>
+</body>
+</html>
